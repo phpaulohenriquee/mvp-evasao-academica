@@ -2,7 +2,7 @@
 
 MVP de Análise de Dados e Boas Práticas · Paulo Henrique Pereira da Silva
 
-[Abrir no Google Colab](https://colab.research.google.com/github/phpaulohenriquee/mvp-evasao-academica/blob/main/mvp.ipynb) · [Ler o notebook com os resultados](mvp.ipynb) · [Acessar os dados](dados/data.csv)
+[Abrir no Google Colab](https://colab.research.google.com/drive/16976M9srdGwXML7D_YLnl2i13BpgX_p5?usp=sharing) · [Ler o notebook com os resultados](mvp.ipynb) · [Acessar os dados](dados/data.csv)
 
 O projeto investiga a evasão entre 4.424 estudantes do Instituto Politécnico de Portalegre, em Portugal. Cada linha descreve um estudante que ingressou entre os anos letivos de 2008/2009 e 2018/2019. A situação acadêmica foi registrada ao fim da duração prevista do curso. Quem ainda estava matriculado pode ter concluído ou abandonado o curso depois desse período.
 
@@ -19,7 +19,7 @@ A seção 5 documenta a conversão dos códigos em categorias, compara cenários
 
 ## Como reproduzir
 
-1. Abra [mvp.ipynb no Colab](https://colab.research.google.com/github/phpaulohenriquee/mvp-evasao-academica/blob/main/mvp.ipynb) e conecte um ambiente Python.
+1. Abra [a versão do GitHub no Colab](https://colab.research.google.com/github/phpaulohenriquee/mvp-evasao-academica/blob/main/mvp.ipynb) e conecte um ambiente Python.
 2. Em **Ambiente de execução**, selecione **Executar tudo**. O notebook lê o [CSV diretamente do GitHub](https://raw.githubusercontent.com/phpaulohenriquee/mvp-evasao-academica/main/dados/data.csv) e consulta o [dicionário da UCI](https://archive.ics.uci.edu/api/dataset?id=697). A execução requer acesso à internet. Os dados são públicos e dispensam upload manual ou credenciais do autor.
 3. Confirme que a leitura inicial retorna 4.424 linhas e 37 colunas e consulte as verificações da Tabela 21, na seção 5.5.
 
